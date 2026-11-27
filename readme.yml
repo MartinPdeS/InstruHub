@@ -1,0 +1,12 @@
+introduction: |-
+  Discover National Instruments devices attached to the acquisition computer through
+  NI-DAQmx. Use the reported device name when configuring a measurement. Device
+  discovery requires the NI driver on the host.
+sections:
+- title: List connected NI devices
+  content: |-
+    .. code-block:: python
+
+       from InstruHub.utils.device_manager import device_manager
+
+       device_manager.print_devices()

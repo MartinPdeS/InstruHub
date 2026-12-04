@@ -35,7 +35,7 @@ version_scheme = "only-version"
 local_scheme = "no-local-version"
 
 [project.optional-dependencies]
-testing = ["martinpdes-maintenance[testing]==0.2.4"]
+testing = ["martinpdes-maintenance[testing]"]
 
 
 documentation = [
@@ -83,4 +83,4 @@ relative_files = true
 Repository = "https://github.com/MartinPdeS/InstruHub"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance==0.2.4"]
+readme = ["martinpdes-maintenance"]
